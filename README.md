@@ -39,14 +39,16 @@ Al ejecutar el script, la consola procesará los casos de prueba definidos y mos
 
 ```text
 --- Resultados para la consulta: 'falta disciplinaria' ---
-Rank 1 | Doc 2 | Score: 0.5843 -> Artículo 110: Las faltas disciplinarias se calificarán como leves, moderadas o graves.
-Rank 2 | Doc 7 | Score: 0.2922 -> Artículo 108: El fraude académico es una falta disciplinaria por quebrantar las normas institucionales.
+Rank 1 | Doc 7 | Score: 0.3289 -> Artículo 108: El fraude académico es una falta disciplinaria por quebrantar las normas institucionales.
 
 --- Resultados para la consulta: 'solicitar reserva de cupo' ---
-Rank 1 | Doc 8 | Score: 1.1399 -> Artículo 36: El estudiante puede solicitar reserva de cupo hasta por dos periodos académicos.
-Rank 2 | Doc 9 | Score: 0.2227 -> Artículo 69: El estudiante puede solicitar revisión de calificación si considera que hay un error.
-Rank 3 | Doc 3 | Score: 0.1774 -> Artículo 52: La solicitud de cancelación de la totalidad de asignaturas se considera retiro voluntario.
+Rank 1 | Doc 8 | Score: 0.4309 -> Artículo 36: El estudiante puede solicitar reserva de cupo hasta por dos periodos académicos.
+Rank 2 | Doc 4 | Score: 0.1414 -> Artículo 41: La condición de estudiante se pierde al perder el cupo por motivos académicos.
+Rank 3 | Doc 9 | Score: 0.1414 -> Artículo 69: El estudiante puede solicitar revisión de calificación si considera que hay un error.
 
 --- Resultados para la consulta: 'promedios altos para beca' ---
-Rank 1 | Doc 1 | Score: 0.4455 -> Artículo 91: Se postula para Matrícula de Honor el estudiante con los promedios más altos.
+Rank 1 | Doc 1 | Score: 0.4605 -> Artículo 91: Se postula para Matrícula de Honor el estudiante con los promedios más altos.
 ```
+**Imagen:**
+<img width="1368" height="938" alt="image" src="https://github.com/user-attachments/assets/74382d73-b363-44e6-9d35-8690187930e4" />
+
